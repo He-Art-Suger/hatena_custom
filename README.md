@@ -8,3 +8,6 @@ LLMに草案作成をしてもらい、細部やLLMが誤認識している部�
 
 2. CSS
 レスポンシブデザイン対応。
+
+## はてなブログURL はこちら
+https://he-art.hatenablog.com/
